@@ -1,3 +1,15 @@
+## What's Changed in 4.9.6
+* feat(tools)!: Remove archived tools by [@Allaman](https://github.com/Allaman)
+* ci(tool-check): Show tool URL in issue by [@Allaman](https://github.com/Allaman)
+* ci(tool-check): Fix issue formatting by [@Allaman](https://github.com/Allaman)
+* ci: Bump checkout action by [@Allaman](https://github.com/Allaman)
+* ci(tool-check): Filter non GitHub URLS; create label by [@Allaman](https://github.com/Allaman)
+* ci: Add automatic tool check by [@Allaman](https://github.com/Allaman)
+* fix: Add more details to self-update by [@Allaman](https://github.com/Allaman)
+* docs: Update CHANGELOG by [@Allaman](https://github.com/Allaman)
+
+**Full Changelog**: https://github.com/Allaman/werkzeugkasten/compare/4.9.5...4.9.6
+
 ## What's Changed in 4.9.5
 * feat(tools): Add jq by [@Allaman](https://github.com/Allaman)
 * fix(tools): Add asset_filters by [@Allaman](https://github.com/Allaman)
