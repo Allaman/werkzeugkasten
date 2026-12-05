@@ -25,9 +25,9 @@ jobs:
           unavailable=""
           archived=""
           while IFS= read -r repo; do
-            response=$(gh api "repos/${repo}" --jq '.archived' 2>/dev/null) || { unavailable="${unavailable}${repo}\n"; continue; }
+            response=$(gh api "repos/${repo}" --jq '.archived' 2>/dev/null) || { unavailable="${unavailable}- ${repo}: https://github.com/${repo}\n"; continue; }
             if [ "$response" = "true" ]; then
-              archived="${archived}${repo}\n"
+              archived="${archived}- ${repo}: https://github.com/${repo}\n"
             fi
           done < <(yq '.tools[].identifier' tool/tools.yaml | grep -E '^[^/]+/[^/]+$' | sort -u)
 
