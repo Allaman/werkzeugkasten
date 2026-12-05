@@ -197,14 +197,6 @@ tools:
     identifier: "johnkerl/miller"
     description: "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON."
     categories: ["Data"]
-  xsv:
-    identifier: "BurntSushi/xsv"
-    description: "A fast CSV command line toolkit written in Rust. (archived)"
-    categories: ["Data"]
-  terrascan:
-    identifier: "tenable/terrascan"
-    description: "Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure."
-    categories: ["Cloud", "Security"]
   tfsec:
     identifier: "aquasecurity/tfsec"
     description: "Security scanner for your Terraform code."
