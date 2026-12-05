@@ -101,7 +101,7 @@ Werkzeugkasten is not intended to replace package managers (such as apt, brew, .
 
 ## Usage
 
-```sh
+```plain
 ❯ werkzeugkasten -help
 Usage: werkzeugkasten [flags]
 Flags:
@@ -127,7 +127,7 @@ Flags:
         Print version
 ```
 
-Werkzeugkasten supports an **interactive** mode and a **non-interactive** mode.
+Werkzeugkasten supports an **interactive** mode and a **noninteractive** mode.
 
 - `werkzeugkasten` will start in interactive mode. Key bindings:
 
@@ -139,7 +139,7 @@ Werkzeugkasten supports an **interactive** mode and a **non-interactive** mode.
   | `r`                     | Browse releases and install a specific version                               |
   | `b`                     | Open the tool's repository in the browser                                    |
   | `c`                     | Open the categories view to filter tools by category (select "All" to clear) |
-  | `v`                     | Show the current werkzeugkasten version                                      |
+  | `v`                     | Show the current Werkzeugkasten version                                      |
   | `/`                     | Text-search within the current (filtered) list                               |
   | `?`                     | Unfold help footer                                                           |
   | `q` / `ESC`             | Quit                                                                         |
