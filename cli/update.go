@@ -31,6 +31,7 @@ func Update(currentVersion string) error {
 	if err := selfupdate.UpdateTo(context.Background(), latest.AssetURL, latest.AssetName, exe); err != nil {
 		return fmt.Errorf("error occurred while updating binary: %w", err)
 	}
-	slog.Info("successfully updated", "version", latest.Version())
+	compareURL := fmt.Sprintf("https://github.com/allaman/werkzeugkasten/compare/%s...%s", currentVersion, latest.Version())
+	slog.Info("successfully updated", "from", currentVersion, "to", latest.Version(), "changes", compareURL)
 	return nil
 }
