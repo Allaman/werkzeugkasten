@@ -40,9 +40,13 @@ jobs:
             exit 0
           fi
 
-          body="Scheduled tool check found problems in tool/tools.yaml:\n"
-          [ -n "$unavailable" ] && body="${body}\n**Unavailable (API error, deleted or renamed):**\n$(echo -e "$unavailable")"
-          [ -n "$archived" ] && body="${body}\n**Archived:**\n$(echo -e "$archived")"
+          body=$(printf 'Scheduled tool check found problems in tool/tools.yaml:')
+          if [ -n "$unavailable" ]; then
+            body=$(printf '%s\n\n**Unavailable (API error, deleted or renamed):**\n%s' "$body" "$(echo -e "$unavailable")")
+          fi
+          if [ -n "$archived" ]; then
+            body=$(printf '%s\n\n**Archived:**\n%s' "$body" "$(echo -e "$archived")")
+          fi
 
           gh issue list --label tool-check --state open --json number --jq '.[0].number' > /tmp/existing_issue
           existing_issue=$(cat /tmp/existing_issue)
