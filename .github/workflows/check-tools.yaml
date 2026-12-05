@@ -11,7 +11,7 @@ jobs:
     permissions:
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Ensure label exists
         run: gh label create tool-check --color FBCA04 --description "Scheduled tool availability check" || true
